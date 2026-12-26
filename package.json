@@ -1,20 +1,18 @@
 {
-  "name": "nodejs",
-  "version": "1.0.0",
-  "description": "",
+  "name": "sauce-server-status",
+  "version": "2.0.0",
+  "description": "Discord bot that watches shredsauce.com and reports when it goes down or comes back.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "deploy-commands": "node deploy-commands.js"
+    "start": "node index.js",
+    "check": "node index.js --check",
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "license": "MIT",
   "dependencies": {
-    "@types/node": "^22.13.11",
-    "discord.js": "^14.18.0",
-    "dotenv": "^16.5.0",
-    "node-fetch": "^2.6.7",
-    "express": "^4.18.2"
+    "discord.js": "^14.18.0"
   }
 }
